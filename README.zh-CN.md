@@ -4,6 +4,8 @@
 
 **直接在 Suno 中为视频配乐 · Score Your Video with Suno**
 
+[达子Jed_Wang 的音乐制作视频 · 哔哩哔哩](https://space.bilibili.com/391899096)
+
 简体中文 | [English](README.md)
 
 [下载 v0.2.1](https://github.com/JedWang000/jed-scoring/releases/tag/v0.2.1) · [安装与使用](docs/usage.md) · [反馈问题](https://github.com/JedWang000/jed-scoring/issues) · [MIT 许可证](LICENSE)
@@ -99,9 +101,7 @@ docs/             使用、兼容性、架构及隐私说明
 
 ## 开发者与定制
 
-开发者：**达子 Jed_Wang** · [哔哩哔哩](https://b23.tv/iNOah8D)。
-
-扩展底部的两个开发者链接默认指向上述地址。构建时可用 `VITE_JED_CONTACT_URL`、`VITE_JED_HOMEPAGE_URL` 分别覆盖；未设置的项保留默认值，非 HTTPS 或无效地址会显示为不可点击文字。这些值会公开写入安装包，不要放入密钥。
+扩展底部的两个开发者链接默认指向 `https://b23.tv/iNOah8D`。构建时可用 `VITE_JED_CONTACT_URL`、`VITE_JED_HOMEPAGE_URL` 分别覆盖；未设置的项保留默认值，非 HTTPS 或无效地址会显示为不可点击文字。这些值会公开写入安装包，不要放入密钥。
 
 ## 贡献与许可
 

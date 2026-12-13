@@ -4,6 +4,8 @@
 
 **Score Your Video with Suno · 直接在 Suno 中为视频配乐**
 
+[Music production videos by 达子Jed_Wang on Bilibili](https://space.bilibili.com/391899096)
+
 English | [简体中文](README.zh-CN.md)
 
 [Download v0.2.1](https://github.com/JedWang000/jed-scoring/releases/tag/v0.2.1) · [Installation & usage](docs/usage.md) · [Report an issue](https://github.com/JedWang000/jed-scoring/issues) · [MIT license](LICENSE)
@@ -98,8 +100,6 @@ docs/             Usage, compatibility, architecture, and privacy
 - After the side panel is closed or reloaded, select the video, confirm the reference clip, and set Offset again; only the language preference is restored.
 
 ## Developer and customization
-
-Developed by **达子 Jed_Wang** · [Bilibili](https://b23.tv/iNOah8D).
 
 The two developer-footer destinations default to `https://b23.tv/iNOah8D`. Build-time `VITE_JED_CONTACT_URL` and `VITE_JED_HOMEPAGE_URL` can override them; each override is evaluated independently. An unsafe explicit override fails closed: non-HTTPS or malformed values become non-interactive text. These values are public build configuration, never secrets.
 
